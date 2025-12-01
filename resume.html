@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nowshin Tabassum - CV</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --primary-color: #6a0dad;
+  --secondary-color: #f8f6fb;
+  --text-color: #333;
+  --bg-color: #fff;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: var(--bg-color);
+  color: var(--text-color);
+}
+
+.container {
+  display: flex;
+  max-width: 1000px;
+  margin: 2rem auto;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.left-column {
+  flex: 0 0 35%;
+  background-color: var(--secondary-color);
+  padding: 2rem 1.5rem;
+}
+
+.right-column {
+  flex: 0 0 65%;
+  padding: 2rem 2rem;
+}
+
+h1, h2, h3, h4 {
+  margin: 0;
+}
+
+.header h1 {
+  font-size: 2rem;
+  color: var(--primary-color);
+}
+
+.header h3 {
+  font-weight: 500;
+  margin-bottom: 1rem;
+  font-size: 1rem;
+}
+
+.contact, .skills, .languages {
+  margin-bottom: 2rem;
+}
+
+.contact div {
+  margin: 0.5rem 0;
+  display: flex;
+  align-items: center;
+  font-size: 0.95rem;
+  color: var(--primary-color);
+}
+
+.contact div svg {
+  margin-right: 0.5rem;
+  fill: var(--primary-color);
+  width: 18px;
+  height: 18px;
+}
+
+.skills .skill, .languages .language {
+  margin-bottom: 1rem;
+}
+
+.skill p, .language p {
+  margin-bottom: 0.3rem;
+  font-weight: 500;
+  font-size: 0.9rem;
+}
+
+.skill-bar, .language-bar {
+  width: 100%;
+  height: 8px;
+  background-color: #ddd;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.skill-bar-fill, .language-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #9b59b6, #6a0dad);
+  border-radius: 4px;
+}
+
+.summary, .experience, .projects {
+  margin-bottom: 2rem;
+}
+
+.summary p {
+  line-height: 1.5;
+}
+
+.experience-card, .project-card {
+  background-color: var(--secondary-color);
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.experience-card h3 {
+  color: var(--primary-color);
+  font-size: 1.1rem;
+}
+
+.experience-card h4 {
+  font-weight: 500;
+  font-size: 0.95rem;
+  margin-bottom: 0.5rem;
+}
+
+.experience-card ul {
+  margin: 0.3rem 0 0 1.2rem;
+  padding: 0;
+  font-size: 0.9rem;
+}
+
+.projects {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.project-card {
+  flex: 1 1 200px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+.project-card a {
+  font-size: 0.9rem;
+  color: var(--primary-color);
+}
+
+@media(max-width: 900px){
+  .container {
+    flex-direction: column;
+  }
+  .left-column, .right-column {
+    flex: 1 1 100%;
+  }
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+  <div class="left-column">
+    <div class="header">
+      <h1>Nowshin Tabassum</h1>
+      <h3>Full-Stack Developer & QA Engineer</h3>
+    </div>
+
+    <div class="contact">
+      <h2>Contact</h2>
+      <div>
+        <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 ..."/></svg> Asia
+      </div>
+      <div>
+        <svg viewBox="0 0 24 24"><path d="M21 8V7l-3 2-2-1-7 7 1 2 2 3h1V8h1z"/></svg> nowshintabassum35@gmail.com
+      </div>
+      <div>
+        <svg viewBox="0 0 24 24"><path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2a1 1 0 011.1-.21 ..."/></svg> +880 184 936 2887
+      </div>
+      <div>
+        <svg viewBox="0 0 24 24"><path d="M12 2L15 8H9l3-6zm0 4v6"/></svg> <a href="https://nowshin.10001mb.com/" target="_blank">Portfolio</a>
+      </div>
+    </div>
+
+    <div class="skills">
+      <h2>Skills</h2>
+      <div class="skill">
+        <p>Website Design & Development</p>
+        <div class="skill-bar"><div class="skill-bar-fill" style="width:95%"></div></div>
+      </div>
+      <div class="skill">
+        <p>WordPress</p>
+        <div class="skill-bar"><div class="skill-bar-fill" style="width:90%"></div></div>
+      </div>
+      <div class="skill">
+        <p>Manual & API Testing</p>
+        <div class="skill-bar"><div class="skill-bar-fill" style="width:85%"></div></div>
+      </div>
+      <div class="skill">
+        <p>Project Management</p>
+        <div class="skill-bar"><div class="skill-bar-fill" style="width:90%"></div></div>
+      </div>
+    </div>
+
+    <div class="languages">
+      <h2>Languages</h2>
+      <div class="language">
+        <p>English</p>
+        <div class="language-bar"><div class="language-bar-fill" style="width:90%"></div></div>
+      </div>
+      <div class="language">
+        <p>Bengali</p>
+        <div class="language-bar"><div class="language-bar-fill" style="width:100%"></div></div>
+      </div>
+      <div class="language">
+        <p>Hindi & Urdu</p>
+        <div class="language-bar"><div class="language-bar-fill" style="width:70%"></div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="right-column">
+    <div class="summary">
+      <h2>Professional Summary</h2>
+      <p>Full-stack developer and QA Engineer with 5+ years of experience delivering 300+ international projects. Skilled in web development, software QA, project management, and client collaboration. Open to relocation and sponsorship.</p>
+    </div>
+
+    <div class="experience">
+      <h2>Experience</h2>
+
+      <div class="experience-card">
+        <h3>Founder & CEO | Web Sixer</h3>
+        <h4>Feb 2025 – Present | <a href="https://websixer.com/" target="_blank">websixer.com</a></h4>
+        <ul>
+          <li>Established a full-service agency delivering websites, UI/UX design, and QA services for international clients.</li>
+          <li>Directed project scoping, task scheduling, and quality control.</li>
+          <li>Managed a cross-functional team delivering 300+ projects with high client satisfaction.</li>
+        </ul>
+      </div>
+
+      <div class="experience-card">
+        <h3>Full-Stack Web Developer (Part-Time) | Shopsery</h3>
+        <h4>Sep 2025 – Present | <a href="https://shopsery.com/" target="_blank">shopsery.com</a></h4>
+        <ul>
+          <li>Built, tested, and maintained WordPress websites with custom integrations.</li>
+          <li>Designed graphics using Canva and AI tools.</li>
+          <li>Handled project management and collaborated on all client requirements alongside one developer.</li>
+        </ul>
+      </div>
+
+      <div class="experience-card">
+        <h3>QA Tester → Project Manager | Cool Cards</h3>
+        <h4>Oct 2024 – Feb 2025 | Germany</h4>
+        <ul>
+          <li>Performed UI/UX and API testing on web applications.</li>
+          <li>Promoted to Project Manager, managing design, marketing, and product development projects.</li>
+          <li>Ensured project delivery on time with high quality standards.</li>
+        </ul>
+      </div>
+
+      <div class="experience-card">
+        <h3>Full-Stack Developer | Nuclear Power Plant</h3>
+        <h4>Nov 2024 – Mar 2025 | Canada</h4>
+        <ul>
+          <li>Designed user-centered interfaces and optimized performance.</li>
+          <li>Ensured cross-device compatibility and ongoing maintenance.</li>
+        </ul>
+      </div>
+
+      <div class="experience-card">
+        <h3>Website Maintenance Engineer & Administrator | Exam Centre London</h3>
+        <h4>Jun 2023 – Aug 2023 | UK (Remote)</h4>
+        <ul>
+          <li>Monitored site performance and handled technical issues.</li>
+          <li>Managed payment systems and student communications.</li>
+        </ul>
+      </div>
+
+      <div class="experience-card">
+        <h3>Software QA Tester (Internship) | a1qa</h3>
+        <h4>Mar 2023 – May 2023 | Belarus</h4>
+        <ul>
+          <li>Performed functional, regression, and cross-browser testing.</li>
+          <li>Created test cases and documented defects using JIRA.</li>
+        </ul>
+      </div>
+
+      <div class="experience-card">
+        <h3>International Admission Officer | International American University</h3>
+        <h4>Oct 2023 – Feb 2024 | USA</h4>
+        <ul>
+          <li>Reviewed student applications and verified documents.</li>
+          <li>Coordinated orientation and admission processes.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="projects">
+      <h2>Projects</h2>
+      <div class="project-card">
+        <h4>Shopsery</h4>
+        <a href="https://shopsery.com/" target="_blank">View Project</a>
+      </div>
+      <div class="project-card">
+        <h4>Eco Luxury</h4>
+        <a href="https://dev-webplayground.pantheonsite.io/eco-luxury-home/" target="_blank">View Project</a>
+      </div>
+      <div class="project-card">
+        <h4>PrimeCart</h4>
+        <a href="https://primecart.websixer.com/" target="_blank">View Project</a>
+      </div>
+      <div class="project-card">
+        <h4>Portfolio</h4>
+        <a href="https://nowshin.10001mb.com/" target="_blank">View Portfolio</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
